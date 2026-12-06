@@ -1,0 +1,78 @@
+/* ---------- Color Palette ----------
+   Burgundy:   #6F263D  (primary)
+   Blue:       #236192  (secondary)
+   Silver:     #A2AAAD  (accent 1)
+   Dark navy:  #0B1F33  (accent 2)
+------------------------------------ */
+
+/* Page-wide styles */
+body {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    background-color: #A2AAAD;
+    color: #0B1F33;
+}
+
+/* Headings use the Oswald font */
+h1, h2 {
+    font-family: Oswald, sans-serif;
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: #6F263D;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    width: 100px;
+}
+
+header h1 {
+    margin: 10px 0;
+}
+
+/* ---------- Navigation ---------- */
+nav {
+    background-color: #0B1F33;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Oswald, sans-serif;
+    margin: 0 15px;
+}
+
+/* Change color when the mouse is over a link */
+nav a:hover {
+    color: #A2AAAD;
+}
+
+/* ---------- Main Content ---------- */
+main {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-top: 5px solid #236192;
+}
+
+main h2 {
+    color: #6F263D;
+}
+
+main p {
+    line-height: 1.6;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #0B1F33;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
