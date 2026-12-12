@@ -76,3 +76,15 @@ footer {
     text-align: center;
     padding: 15px;
 }
+
+.timeline {
+  list-style-type: '-- ';
+}
+.timeline li{
+    margin:10px 0;
+}
+.boldlistitem {
+    font-family: Oswald, sans-serif;
+    color: #6F263D;
+    font-size:1.2em;
+}
